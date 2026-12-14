@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { site } from "@/lib/site";
 
 const assetRoot = "/assets";
 
@@ -14,6 +15,7 @@ export function SiteFooter() {
         <div className="footer-links">
           <Link className="footer-status" href="https://status.ujjwaluzu.in" target="_blank" rel="noopener noreferrer">Status</Link>
           <Link className="footer-status" href="https://tools.ujjwaluzu.in" target="_blank" rel="noopener noreferrer">Tools</Link>
+          <Link className="footer-status" href={site.socials.instagram} target="_blank" rel="noopener noreferrer">Instagram</Link>
         </div>
       </div>
     </footer>

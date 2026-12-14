@@ -16,7 +16,7 @@ export const site = {
     linkedin: "https://www.linkedin.com/in/ujjwaluzu",
     x: "https://x.com/ujjwaluzu",
     github: "https://github.com/ujjwaluzu",
-    instagram: "https://www.instagram.com/repouzu",
+    instagram: "https://www.instagram.com/ujjwaluzu",
   },
 } as const;
 
